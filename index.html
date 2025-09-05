@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مولد البرومبت: المخطط الهندسي لصور Gemini Nano Banana</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+        body {
+            font-family: 'Cairo', sans-serif;
+            direction: rtl;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <div class="container mx-auto p-4 md:p-8">
+
+        <!-- Header -->
+        <header class="text-center mb-8">
+            <h1 class="text-4xl md:text-5xl font-bold text-blue-600 mb-2">مولد البرومبت</h1>
+            <h2 class="text-xl md:text-2xl text-gray-600">المخطط الهندسي لصور Gemini Nano Banana</h2>
+        </header>
+
+        <main class="bg-white rounded-xl shadow-lg p-6 md:p-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
+            
+            <!-- Left Panel - Form -->
+            <div class="order-2 lg:order-1">
+                <h3 class="text-2xl font-bold mb-6 text-gray-700">أنشئ مخططك الهندسي</h3>
+
+                <!-- Main Idea (kept as text for user input) -->
+                <div class="mb-6">
+                    <label for="mainIdea" class="block text-gray-700 font-semibold mb-2">الفكرة الأساسية</label>
+                    <textarea id="mainIdea" rows="3" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition duration-300" placeholder="اكتب وصفًا واضحًا ومفصلاً لفكرة الصورة الرئيسية، مثلاً: 'رجل عجوز يجلس في مقهى قديم في باريس، يقرأ جريدة الصباح'."></textarea>
+                </div>
+                
+                <!-- New Select-based sections -->
+                
+                <!-- Style -->
+                <div class="mb-6">
+                    <label for="style" class="block text-gray-700 font-semibold mb-2">النمط والأسلوب</label>
+                    <select id="style" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition duration-300">
+                        <option value="photorealistic" selected>تصوير فوتوغرافي واقعي</option>
+                        <option value="cinematic">سينمائي</option>
+                        <option value="documentary">وثائقي</option>
+                        <option value="anime">أنمي</option>
+                        <option value="watercolor">ألوان مائية</option>
+                        <option value="pencil_sketch">رسم بالقلم الرصاص</option>
+                        <option value="pixel_art">فن البكسل</option>
+                    </select>
+                </div>
+
+                <!-- Quality -->
+                <div class="mb-6">
+                    <label class="block text-gray-700 font-semibold mb-2">الجودة والتفاصيل</label>
+                    <div class="flex flex-wrap gap-2">
+                        <div class="flex items-center">
+                            <input type="checkbox" id="superRealistic" value="super realistic" class="rounded text-blue-600 focus:ring-blue-500">
+                            <label for="superRealistic" class="mr-2 text-sm text-gray-600">واقعية فائقة</label>
+                        </div>
+                        <div class="flex items-center">
+                            <input type="checkbox" id="richDetails" value="richly detailed" class="rounded text-blue-600 focus:ring-blue-500">
+                            <label for="richDetails" class="mr-2 text-sm text-gray-600">غنية بالتفاصيل</label>
+                        </div>
+                        <div class="flex items-center">
+                            <input type="checkbox" id="highResolution" value="high resolution" class="rounded text-blue-600 focus:ring-blue-500">
+                            <label for="highResolution" class="mr-2 text-sm text-gray-600">عالية الدقة</label>
+                        </div>
+                        <div class="flex items-center">
+                            <input type="checkbox" id="professionalQuality" value="professional quality" class="rounded text-blue-600 focus:ring-blue-500">
+                            <label for="professionalQuality" class="mr-2 text-sm text-gray-600">جودة احترافية</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lighting -->
+                <div class="mb-6">
+                    <label for="lighting" class="block text-gray-700 font-semibold mb-2">الإضاءة</label>
+                    <select id="lighting" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition duration-300">
+                        <option value="natural light" selected>إضاءة طبيعية</option>
+                        <option value="studio lighting">بجودة استوديو</option>
+                        <option value="dramatic lighting">درامية</option>
+                        <option value="soft lighting">ناعمة</option>
+                        <option value="hard lighting">قاسية</option>
+                        <option value="backlight">إضاءة خلفية</option>
+                    </select>
+                </div>
+
+                <!-- Technical Specs -->
+                <div class="mb-6">
+                    <label class="block text-gray-700 font-semibold mb-2">المواصفات التقنية</label>
+                    <div class="flex flex-wrap gap-2">
+                        <div class="flex items-center">
+                            <input type="checkbox" id="depthOfField" value="shallow depth of field, sharp focus on subject, bokeh background" class="rounded text-blue-600 focus:ring-blue-500">
+                            <label for="depthOfField" class="mr-2 text-sm text-gray-600">عمق الميدان</label>
+                        </div>
+                        <div class="flex items-center">
+                            <input type="checkbox" id="wideAngle" value="wide angle, panoramic view" class="rounded text-blue-600 focus:ring-blue-500">
+                            <label for="wideAngle" class="mr-2 text-sm text-gray-600">بعد بؤري واسع</label>
+                        </div>
+                        <div class="flex items-center">
+                            <input type="checkbox" id="macro" value="macro photography, intricate details" class="rounded text-blue-600 focus:ring-blue-500">
+                            <label for="macro" class="mr-2 text-sm text-gray-600">تصوير ماكرو</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Material Properties -->
+                <div class="mb-6">
+                    <label class="block text-gray-700 font-semibold mb-2">خصائص المواد</label>
+                    <div class="flex flex-wrap gap-2">
+                        <div class="flex items-center">
+                            <input type="checkbox" id="realisticSkin" value="realistic skin texture, natural imperfections" class="rounded text-blue-600 focus:ring-blue-500">
+                            <label for="realisticSkin" class="mr-2 text-sm text-gray-600">ملمس جلد واقعي</label>
+                        </div>
+                        <div class="flex items-center">
+                            <input type="checkbox" id="fabricDetails" value="detailed fabric texture, realistic folds" class="rounded text-blue-600 focus:ring-blue-500">
+                            <label for="fabricDetails" class="mr-2 text-sm text-gray-600">تفاصيل القماش</label>
+                        </div>
+                        <div class="flex items-center">
+                            <input type="checkbox" id="wornSurfaces" value="worn surfaces, natural oxidation" class="rounded text-blue-600 focus:ring-blue-500">
+                            <label for="wornSurfaces" class="mr-2 text-sm text-gray-600">أسطح متآكلة</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Environmental Factors -->
+                <div class="mb-6">
+                    <label for="environment" class="block text-gray-700 font-semibold mb-2">العوامل البيئية</label>
+                    <select id="environment" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition duration-300">
+                        <option value="" selected>لا شيء</option>
+                        <option value="atmospheric depth, subtle fog">ضبابية المسافة</option>
+                        <option value="rain effects, wet ground">تأثيرات المطر</option>
+                        <option value="dust particles in the air">جسيمات الغبار</option>
+                        <option value="snow falling">تساقط الثلوج</option>
+                    </select>
+                </div>
+                
+                <!-- Time of Day / Season -->
+                <div class="mb-6">
+                    <label for="timeOfDay" class="block text-gray-700 font-semibold mb-2">الوقت والموسم</label>
+                    <select id="timeOfDay" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition duration-300">
+                        <option value="" selected>لا شيء</option>
+                        <option value="golden hour">الساعة الذهبية (قبل الغروب)</option>
+                        <option value="blue hour">الساعة الزرقاء (بعد الغروب)</option>
+                        <option value="midday">منتصف النهار</option>
+                        <option value="night">الليل</option>
+                        <option value="summer">الصيف</option>
+                        <option value="autumn">الخريف</option>
+                        <option value="winter">الشتاء</option>
+                        <option value="spring">الربيع</option>
+                    </select>
+                </div>
+
+                <!-- Composition Controls -->
+                <div class="mb-6">
+                    <label class="block text-gray-700 font-semibold mb-2">ضوابط التكوين</label>
+                    <div class="flex flex-wrap gap-2">
+                        <div class="flex items-center">
+                            <input type="checkbox" id="ruleOfThirds" value="rule of thirds composition" class="rounded text-blue-600 focus:ring-blue-500">
+                            <label for="ruleOfThirds" class="mr-2 text-sm text-gray-600">قاعدة الأثلاث</label>
+                        </div>
+                        <div class="flex items-center">
+                            <input type="checkbox" id="goldenRatio" value="golden ratio composition" class="rounded text-blue-600 focus:ring-blue-500">
+                            <label for="goldenRatio" class="mr-2 text-sm text-gray-600">النسبة الذهبية</label>
+                        </div>
+                        <div class="flex items-center">
+                            <input type="checkbox" id="symmetrical" value="symmetrical composition" class="rounded text-blue-600 focus:ring-blue-500">
+                            <label for="symmetrical" class="mr-2 text-sm text-gray-600">تكوين متوازن</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Keywords -->
+                <div class="mb-6">
+                    <label class="block text-gray-700 font-semibold mb-2">كلمات مفتاحية للجودة</label>
+                    <div class="flex flex-wrap gap-2">
+                        <div class="flex items-center">
+                            <input type="checkbox" id="natgeo" value="inspired by National Geographic" class="rounded text-blue-600 focus:ring-blue-500">
+                            <label for="natgeo" class="mr-2 text-sm text-gray-600">مستوحى من ناشيونال جيوغرافيك</label>
+                        </div>
+                        <div class="flex items-center">
+                            <input type="checkbox" id="masterpiece" value="masterpiece" class="rounded text-blue-600 focus:ring-blue-500">
+                            <label for="masterpiece" class="mr-2 text-sm text-gray-600">تحفة فنية</label>
+                        </div>
+                        <div class="flex items-center">
+                            <input type="checkbox" id="awardWinning" value="award winning photograph" class="rounded text-blue-600 focus:ring-blue-500">
+                            <label for="awardWinning" class="mr-2 text-sm text-gray-600">صورة فائزة بجائزة</label>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Right Panel - Output -->
+            <div class="order-1 lg:order-2">
+                <h3 class="text-2xl font-bold mb-6 text-gray-700">مخططك الهندسي (JSON)</h3>
+                <div class="bg-gray-800 text-green-400 rounded-lg p-4 md:p-6 mb-4 overflow-auto min-h-[300px]">
+                    <pre id="outputCode" class="whitespace-pre-wrap text-sm md:text-base"></pre>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button id="copyButton" class="w-full sm:w-auto bg-blue-600 text-white font-bold py-3 px-6 rounded-lg hover:bg-blue-700 transition-colors duration-300 shadow-md transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        نسخ البرومبت
+                    </button>
+                    <button id="resetButton" class="w-full sm:w-auto bg-gray-400 text-gray-800 font-bold py-3 px-6 rounded-lg hover:bg-gray-500 transition-colors duration-300 shadow-md transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-gray-500">
+                        إعادة تعيين
+                    </button>
+                </div>
+                <div id="copyMessage" class="mt-4 text-green-500 font-semibold text-center hidden">تم نسخ البرومبت بنجاح!</div>
+            </div>
+        </main>
+        
+        <!-- Footer -->
+        <footer class="text-center mt-8 text-gray-500 text-sm">
+            <p>ابدأ في إعطاء Gemini Nano Banana "مخططات هندسية" بدلاً من "أمنيات".</p>
+        </footer>
+
+    </div>
+
+    <script>
+        // DOM elements
+        const mainIdeaEl = document.getElementById('mainIdea');
+        const styleEl = document.getElementById('style');
+        const qualityEls = document.querySelectorAll('#quality input[type="checkbox"]');
+        const lightingEl = document.getElementById('lighting');
+        const technicalEls = document.querySelectorAll('.mb-6 input[type="checkbox"]'); // Catch all checkboxes for a more generic approach
+        const environmentEl = document.getElementById('environment');
+        const timeOfDayEl = document.getElementById('timeOfDay');
+        const compositionEls = document.querySelectorAll('.mb-6 input[type="checkbox"]'); // Catch all checkboxes
+        const keywordsEls = document.querySelectorAll('.mb-6 input[type="checkbox"]'); // Catch all checkboxes
+        const outputCodeEl = document.getElementById('outputCode');
+        const copyButton = document.getElementById('copyButton');
+        const resetButton = document.getElementById('resetButton');
+        const copyMessageEl = document.getElementById('copyMessage');
+
+        // Function to generate the JSON output
+        function generatePrompt() {
+            const getSelectedCheckboxes = (elements) => {
+                return Array.from(elements)
+                    .filter(cb => cb.checked)
+                    .map(cb => cb.value);
+            };
+
+            const prompt = {
+                'الفكرة الأساسية': mainIdeaEl.value || '',
+                'النمط': styleEl.value || '',
+                'الجودة والتفاصيل': getSelectedCheckboxes(qualityEls),
+                'الإضاءة': lightingEl.value || '',
+                'المواصفات التقنية': getSelectedCheckboxes(document.querySelectorAll('#depthOfField, #wideAngle, #macro')),
+                'خصائص المواد': getSelectedCheckboxes(document.querySelectorAll('#realisticSkin, #fabricDetails, #wornSurfaces')),
+                'العوامل البيئية': environmentEl.value || '',
+                'الوقت والموسم': timeOfDayEl.value || '',
+                'ضوابط التكوين': getSelectedCheckboxes(document.querySelectorAll('#ruleOfThirds, #goldenRatio, #symmetrical')),
+                'كلمات مفتاحية للجودة': getSelectedCheckboxes(document.querySelectorAll('#natgeo, #masterpiece, #awardWinning')),
+            };
+
+            // Convert to JSON string with indentation for readability
+            outputCodeEl.textContent = JSON.stringify(prompt, null, 2);
+        }
+
+        // Event listeners for real-time updates
+        mainIdeaEl.addEventListener('input', generatePrompt);
+        styleEl.addEventListener('change', generatePrompt);
+        lightingEl.addEventListener('change', generatePrompt);
+        environmentEl.addEventListener('change', generatePrompt);
+        timeOfDayEl.addEventListener('change', generatePrompt);
+
+        // Add event listeners for all checkboxes
+        const allCheckboxes = document.querySelectorAll('input[type="checkbox"]');
+        allCheckboxes.forEach(el => el.addEventListener('change', generatePrompt));
+
+        // Copy button functionality
+        copyButton.addEventListener('click', () => {
+            const textToCopy = outputCodeEl.textContent;
+            if (textToCopy) {
+                document.execCommand('copy');
+                copyMessageEl.classList.remove('hidden');
+                setTimeout(() => {
+                    copyMessageEl.classList.add('hidden');
+                }, 2000);
+            }
+        });
+
+        // Reset button functionality
+        resetButton.addEventListener('click', () => {
+            mainIdeaEl.value = '';
+            styleEl.value = 'photorealistic';
+            lightingEl.value = 'natural light';
+            environmentEl.value = '';
+            timeOfDayEl.value = '';
+            allCheckboxes.forEach(cb => cb.checked = false);
+            generatePrompt();
+        });
+
+        // Initial generation on page load
+        generatePrompt();
+
+    </script>
+</body>
+</html>
